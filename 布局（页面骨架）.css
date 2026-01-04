@@ -1,0 +1,6 @@
+.container {
+  width: 100%;            /* 宽度撑满父元素 */
+  min-height: 100vh;      /* 最小高度 = 一个屏幕高度 */
+  padding: 20px;         /* 内边距 */
+  box-sizing: border-box;/* padding 不再撑大盒子 */
+}

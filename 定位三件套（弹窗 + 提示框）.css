@@ -1,0 +1,7 @@
+.modal {
+  position: fixed;        /* 相对浏览器定位 */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* 真·居中 */
+  z-index: 999;           /* 层级提高 */
+}

@@ -1,0 +1,12 @@
+.btn {
+  padding: 8px 16px;           /* 内边距 */
+  border-radius: 6px;         /* 圆角 */
+  border: none;               /* 去边框 */
+  cursor: pointer;           /* 鼠标小手 */
+  background-color: #409eff;  /* 背景色 */
+  color: #fff;               /* 文字白色 */
+}
+
+.btn:hover {
+  opacity: 0.8;              /* 悬浮变透明一点 */
+}/*悬浮效果 */

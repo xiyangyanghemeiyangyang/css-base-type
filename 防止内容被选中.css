@@ -1,0 +1,3 @@
+.no-select {
+  user-select: none; /* 禁止文字被选中 */
+}

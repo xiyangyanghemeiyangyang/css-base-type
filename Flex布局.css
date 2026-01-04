@@ -1,0 +1,14 @@
+.flex {
+  display: flex;                /* 开启弹性布局 */
+  justify-content: center;      /* 水平居中 */
+  align-items: center;          /* 垂直居中 */
+}
+
+
+.space-between {
+  justify-content: space-between; /* 两端对齐，中间均分 */
+}
+
+.column {
+  flex-direction: column;       /* 主轴变成竖向 */
+}
